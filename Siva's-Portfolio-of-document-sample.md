@@ -1,31 +1,39 @@
+
+# User Assistance Guide
+
+## User Assistance Guide-Calculator Mobile App
+
 # Table of Contents
 
-1.[Introduction](#User-Assistance-Guide)
+1.[Introduction](#Introduction)
 
 2.[Procedure](#User-Assistance-Calculator-MobileApp)
 
 
-# User Assistance Guide
+# 1.Introduction
 
-## User Assistance-Calculator Mobile App
+Calculator is a tool which used to do basic mathematic calculations such addition, subtraction, multiplication, and division.
 
-Open tools folder in your mobile.
+# 2.Procedure
 
-Then Click on calculator app.
+Step 1:Unlock your mobile screen and navigate to calculator Application in Tools.
 
-Then, you will have following screen in your Mobile.
+Step 2: Click on calculator app.
+
+Step 3 :You can find following screen appears in your mobile.
 
 ![this is mobile calculator app](https://github.com/Sivaa743/User-Assistance-siva-GN/blob/main/download.jfif)
 
-Click on the first number(for example click 3) and click on the functionality(check below table for symbol) you want to perform then select second number(4).
+Step 4 :Click on the first number(for example click 3) and click on the functionality(check below table for symbol) you want to perform then select 
+        second number(for example 4).
 
-| 1. SUM| 1.SUBTRACTION|3.MULIPICATION|
- ---|---|---|
-|+|-|*|
+| 1. ADDITION| 1.SUBTRACTION|3.MULIPICATION|4.DIVISION|
+ ---|---|---|---|
+|+|-|*|%|
 
-Then click on symbol '='.
+Step 5 :Then click on symbol '='.
 
-You will get your results on the screen(4+3=7).
+You will get results on your screen(4+3=7).
 
 For more clarification send mail to [aerosiva743@gmail.com](Mailto:aerosiva743@gmail.com).
 
