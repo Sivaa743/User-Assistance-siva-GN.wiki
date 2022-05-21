@@ -1,8 +1,8 @@
 # Table of Contents
 
-1.[Tile 1](#User-Assistance-Guide)
+1.[Introduction](#User-Assistance-Guide)
 
-2.[Title 2](#User-Assistance-Calculator-MobileApp)
+2.[Procedure](#User-Assistance-Calculator-MobileApp)
 
 
 # User Assistance Guide
