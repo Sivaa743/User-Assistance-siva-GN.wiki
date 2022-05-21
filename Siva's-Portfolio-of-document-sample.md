@@ -35,6 +35,6 @@ Step 5 :Then click on symbol '='.
 
 You will get results on your screen(4+3=7).
 
-For more clarification send mail to [aerosiva743@gmail.com](Mailto:aerosiva743@gmail.com).
+For more clarification Please send mail to [aerosiva743@gmail.com](Mailto:aerosiva743@gmail.com).
 
 
