@@ -5,10 +5,9 @@
 
 # Table of Contents
 
-1.[Introduction](#Introduction)
+1.[Introduction](https://github.com/Sivaa743/User-Assistance-siva-GN/wiki/Work-Sample/_edit#1introduction)
 
-2.[Procedure](#User-Assistance-Calculator-MobileApp)
-
+2.[Procedure](https://github.com/Sivaa743/User-Assistance-siva-GN/wiki/Work-Sample/_edit#2procedure)
 
 # 1.Introduction
 
@@ -35,6 +34,6 @@ Step 5 :Then click on symbol '='.
 
 You will get results on your screen(4+3=7).
 
-For more clarification Please send mail to [aerosiva743@gmail.com](Mailto:aerosiva743@gmail.com).
+For more clarification Please send mail to [Gomathinayagamsiva M](Mailto:aerosiva743@gmail.com).
 
 
