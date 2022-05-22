@@ -32,7 +32,7 @@ Step 4 :Click on the first number(for example click 3) and click on the function
 
 Step 5 :Then click on symbol '='.
 
-You will get results on your screen(4+3=7).
+You will get the result on your screen(4+3=7).
 
 For more clarification Please send mail to [Gomathinayagamsiva M](Mailto:aerosiva743@gmail.com).
 
