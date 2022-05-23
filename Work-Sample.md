@@ -19,7 +19,7 @@ Step 1:Unlock your mobile screen and navigate to calculator Application in Tools
 
 Step 2: Click on calculator app.
 
-Step 3 :You can able to find following screen in your mobile.
+Step 3 :You can find following screen in your mobile.
 
 ![this is mobile calculator app](https://github.com/Sivaa743/User-Assistance-siva-GN/blob/main/download.jfif)
 
