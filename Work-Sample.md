@@ -26,7 +26,7 @@ Step 3 :You can able to find following screen in your mobile.
 Step 4 :Click on the first number(for example click 3) and click on the functionality(check below table for symbol) you want to perform then select 
         second number(for example 4).
 
-| 1. ADDITION| 1.SUBTRACTION|3.MULIPICATION|4.DIVISION|
+| 1. ADDITION| 2.SUBTRACTION|3.MULIPICATION|4.DIVISION|
  ---|---|---|---|
 |+|-|*|%|
 
